@@ -1,0 +1,41 @@
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    background-color: #f5f5f5;
+    /* Light gray background for depth */
+}
+
+/* Global styles for better spacing and consistency */
+.mat-mdc-card {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.mat-mdc-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.mat-mdc-button {
+    border-radius: 8px;
+    text-transform: none;
+    /* Remove uppercase for modern look */
+}
+
+.mat-mdc-form-field {
+    margin-bottom: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .mat-mdc-toolbar {
+        padding: 0 16px;
+    }
+}

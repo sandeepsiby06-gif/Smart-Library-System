@@ -1,0 +1,23 @@
+<mat-toolbar class="navbar" color="primary">
+    <mat-toolbar-row>
+        <span class="title">
+            <mat-icon>library_books</mat-icon>
+            Library Management System
+        </span>
+        <span class="spacer"></span>
+        <nav>
+            <a mat-button routerLink="/books" routerLinkActive="active-link">
+                <mat-icon>menu_book</mat-icon>
+                Books
+            </a>
+            <a mat-button routerLink="/borrow" routerLinkActive="active-link">
+                <mat-icon>arrow_downward</mat-icon>
+                Borrow
+            </a>
+            <a mat-button routerLink="/return" routerLinkActive="active-link">
+                <mat-icon>arrow_upward</mat-icon>
+                Return
+            </a>
+        </nav>
+    </mat-toolbar-row>
+</mat-toolbar>
