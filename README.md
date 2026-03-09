@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LibraryHub - Professional SaaS Library Management System
 
 Modern, production-ready library management system built with Angular 20.
@@ -93,3 +94,7 @@ src/app/
 ## 📝 License
 
 MIT
+=======
+# Smart-Library-System
+Smart Library System Website using Angular
+>>>>>>> 10fdb24ab588d95c588608986667ba18760e6bb3
