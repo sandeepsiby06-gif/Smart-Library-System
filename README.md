@@ -1,63 +1,95 @@
-<<<<<<< HEAD
-# LibraryManagementSystem
+# LibraryHub - Professional SaaS Library Management System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.9.
+Modern, production-ready library management system built with Angular 20.
 
-## Development server
-
-To start a local development server, run:
+## 🚀 Quick Start
 
 ```bash
-ng serve
+npm install
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Visit: **http://localhost:4200**
 
-## Code scaffolding
+## 🔐 Login Credentials
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+Email: admin@library.com
+Password: admin123
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## ✨ Features
 
-```bash
-ng generate --help
+### Authentication
+- Professional login page with split-screen design
+- Secure authentication with route guards
+- User session management
+
+### Dashboard
+- Real-time statistics cards
+- Quick action shortcuts
+- Modern card-based layout
+- Interactive hover effects
+
+### Book Management
+- Browse books with advanced search
+- Filter by availability
+- Add/Delete books with validation
+- Detailed book view with route parameters
+
+### Transaction Management
+- Borrow books with reactive forms
+- Return books with overdue highlighting
+- Transaction tracking
+- Date validation
+
+### Member Management
+- View all library members
+- Member status tracking
+- Contact information display
+
+## 🎨 Design Features
+
+- Split-screen login page
+- Gradient color schemes
+- Material Design components
+- Responsive grid layouts
+- Smooth animations
+- Interactive cards
+- Professional typography
+- Clean white background
+
+## 📁 Project Structure
+
+```
+src/app/
+├── components/
+│   ├── login/          # Authentication page
+│   ├── dashboard/      # Main dashboard with stats
+│   ├── navbar/         # Navigation with logout
+│   ├── book-list/      # Book management
+│   ├── book-detail/    # Book details
+│   ├── borrow-book/    # Borrow form
+│   ├── return-book/    # Return transactions
+│   ├── members/        # Member listing
+│   └── add-book-dialog/# Add book modal
+├── services/           # Business logic
+├── guards/             # Route protection
+├── models/             # TypeScript interfaces
+├── pipes/              # Custom filters
+└── directives/         # Custom directives
 ```
 
-## Building
+## 🛠️ Tech Stack
 
-To build the project run:
+- Angular 20.3
+- TypeScript 5.9
+- Angular Material 20.2
+- RxJS 7.8
+- Reactive Forms
+- Route Guards
+- HTTP Interceptors
 
-```bash
-ng build
-```
+## 📝 License
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-=======
-# Library-Managment
->>>>>>> e2206c37ffab1cc405b618296100f1b533ae0492
+MIT
